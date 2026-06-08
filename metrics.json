@@ -1,0 +1,23 @@
+{
+  "model": "Random ForestClassifier",
+  "threshold": 0.4,
+  "test_roc_auc": 0.5248,
+  "test_pr_auc": 0.2282,
+  "precision_churn": 0.1978,
+  "recall_churn": 0.8675,
+  "f1_churn": 0.3221,
+  "accuracy": 0.282,
+  "confusion_matrix": [
+    [
+      47,
+      292
+    ],
+    [
+      11,
+      72
+    ]
+  ],
+  "train_size": 1182,
+  "test_size": 422,
+  "n_features": 6
+}
